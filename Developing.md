@@ -1,0 +1,3 @@
+- vscode inside docker container [[0]](https://code.visualstudio.com/docs/remote/containers)
+- manage secrets in docker-compose [[0]](https://docs.docker.com/engine/swarm/secrets/#use-secrets-in-compose)
+- testing [[0]](https://www.google.com/search?client=firefox-b-1-d&q=localstack+tutorial)[[1]](https://github.com/localstack/localstack)[[2]](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/serverless-sam-cli-using-start-api.html)
