@@ -1,0 +1,3 @@
+- Create schemas [[0]](https://github.com/Vheissu/Open-Source-Database-Schemas/blob/master/vheissu-instagram-schema.md)
+- run redis on aws ec2 fargate instance, with elastic block storage as backend [[0]](https://www.google.com/search?q=redis+cache+database+query+best+practices
+https://www.google.com/search?client=firefox-b-1-d&q=redis+docker)
