@@ -18,3 +18,6 @@ https://github.com/aws/aws-sdk-go/blob/master/service/s3/api.go#L5770
 
 # Testing
 - mock user within tests [[0]](https://lumigo.io/blog/sftt-2-using-cognito-in-serverless-integration-testing/)[[1]](https://stackoverflow.com/questions/41404878/aws-cognito-test-environment)[[2]](https://www.mtmckenna.com/posts/2019/01/05/working-locally-with-cognito)
+- e2e testing [[0]](https://blog.logrocket.com/end-to-end-testing-react-apps-with-puppeteer-and-jest-ce2f414b4fd7/)
+    - cpyress [[0]](https://www.cypress.io/features)
+    - testing [[0]](https://docs.cypress.io/examples/examples/recipes.html#Testing-the-DOM)[[1]](https://markpollmann.com/testing-react-applications)
