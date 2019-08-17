@@ -16,4 +16,5 @@
 https://github.com/aws/aws-sdk-go/blob/master/service/s3/api.go#L5770
 - allow CORS [[0]](https://docs.aws.amazon.com/AmazonS3/latest/user-guide/add-cors-configuration.html)
 
-Testing:
+# Testing
+- mock user within tests [[0]](https://lumigo.io/blog/sftt-2-using-cognito-in-serverless-integration-testing/)[[1]](https://stackoverflow.com/questions/41404878/aws-cognito-test-environment)[[2]](https://www.mtmckenna.com/posts/2019/01/05/working-locally-with-cognito)
