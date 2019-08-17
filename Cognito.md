@@ -1,12 +1,7 @@
 - Cognito Javascript Docs [[0]](https://docs.aws.amazon.com/cognito/latest/developerguide/setting-up-the-javascript-sdk.html)
 # Testing
-- mock user within tests:
-https://lumigo.io/blog/sftt-2-using-cognito-in-serverless-integration-testing/
-https://stackoverflow.com/questions/41404878/aws-cognito-test-environment
-https://www.mtmckenna.com/posts/2019/01/05/working-locally-with-cognito
-- e2e testing [[0]](https://blog.logrocket.com/end-to-end-testing-react-apps-with-puppeteer-and-jest-ce2f414b4fd7/)
-    - cpyress [[0]](https://www.cypress.io/features)
-    - testing [[0]](https://docs.cypress.io/examples/examples/recipes.html#Testing-the-DOM)[[1]](https://markpollmann.com/testing-react-applications)
+- mock user within tests [[0]](https://lumigo.io/blog/sftt-2-using-cognito-in-serverless-integration-testing/)[[1]](https://stackoverflow.com/questions/41404878/aws-cognito-test-environment)[[2]](https://www.mtmckenna.com/posts/2019/01/05/working-locally-with-cognito)
+
 # Underlying Functionality
 ```
 curl -X POST --data @aws-auth-data.json \
