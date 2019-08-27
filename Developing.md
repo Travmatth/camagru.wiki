@@ -8,3 +8,7 @@ Can run in local/test/prod/travis
 Load appr. Var depending on env
 
 Testing & local docker containers for db & cache. 
+https://stackoverflow.com/questions/43871759/testing-elasticache-and-serverless-aws-lambda-locally
+
+https://d0.awsstatic.com/whitepapers/performance-at-scale-with-amazon-elasticache.pdf
+
