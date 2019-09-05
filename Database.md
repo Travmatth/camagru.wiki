@@ -3,3 +3,5 @@
 https://www.google.com/search?client=firefox-b-1-d&q=redis+docker)
 
 Paginate large queries http://ls.pwd.io/2014/07/efficient-paging-with-mysql-and-redis-ordered-sets/
+https://www.alexedwards.net/blog/working-with-redis
+https://redis.io/topics/security
